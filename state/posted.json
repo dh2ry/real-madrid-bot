@@ -6349,17 +6349,20 @@
     "564762:post:rm": 1795916399182,
     "564762:post:opp": 1795916399357,
     "564762:motm": 1795916400790,
-    "564762:milestones:post": 1795916400851,
-    "564762:standings": 1795916400914
+    "564762:milestones:post": 1795944535462,
+    "564762:standings": 1795944535539,
+    "cover:marca:2026-11-29": 1795944534328,
+    "cover:as:2026-11-29": 1795944535225,
+    "onthisday:2026-11-29": 1795944540379
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1795898264301,
+    "fetchedAt": 1795944532494,
     "list": [
       {
         "id": "564762",
         "kickoff": 1795896000000,
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "competition": "Primera Division",
         "isHome": true,
         "opponent": {
@@ -6370,8 +6373,8 @@
         "rmCrest": "https://crests.football-data.org/86.png",
         "venue": null,
         "score": {
-          "home": 0,
-          "away": 1
+          "home": 1,
+          "away": 2
         },
         "matchday": 14,
         "stage": "REGULAR_SEASON"
@@ -6435,10 +6438,30 @@
         },
         "matchday": 6,
         "stage": "LEAGUE_STAGE"
+      },
+      {
+        "id": "564780",
+        "kickoff": 1797192000000,
+        "status": "TIMED",
+        "competition": "Primera Division",
+        "isHome": true,
+        "opponent": {
+          "name": "Osasuna",
+          "fullName": "CA Osasuna",
+          "crest": "https://crests.football-data.org/79.png"
+        },
+        "rmCrest": "https://crests.football-data.org/86.png",
+        "venue": null,
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "matchday": 16,
+        "stage": "REGULAR_SEASON"
       }
     ]
   },
-  "lastNewsRun": 1795916399437,
+  "lastNewsRun": 1795944532529,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6926,7 +6949,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1795916400760,
+  "officialXRun": 1795944534277,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -6992,6 +7015,6 @@
     "564762:post:rm": 1,
     "564762:post:opp": 1,
     "564762:motm": 1,
-    "564762:milestones:post": 1
+    "564762:milestones:post": 2
   }
 }
