@@ -6345,7 +6345,12 @@
     "cover:as:2026-11-28": 1795898265905,
     "564762:matchinfo": 1795870011919,
     "564762:milestones:pre": 1795870015157,
-    "onthisday:2026-11-28": 1795898266159
+    "onthisday:2026-11-28": 1795898266159,
+    "564762:post:rm": 1795916399182,
+    "564762:post:opp": 1795916399357,
+    "564762:motm": 1795916400790,
+    "564762:milestones:post": 1795916400851,
+    "564762:standings": 1795916400914
   },
   "afIds": {},
   "fixtures": {
@@ -6433,7 +6438,7 @@
       }
     ]
   },
-  "lastNewsRun": 1795901745461,
+  "lastNewsRun": 1795916399437,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6921,7 +6926,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1795902698632,
+  "officialXRun": 1795916400760,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -6983,6 +6988,10 @@
     "564762:pre:opp": 3,
     "564762:absences": 3,
     "564762:matchinfo": 1,
-    "564762:milestones:pre": 1
+    "564762:milestones:pre": 1,
+    "564762:post:rm": 1,
+    "564762:post:opp": 1,
+    "564762:motm": 1,
+    "564762:milestones:post": 1
   }
 }
