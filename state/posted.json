@@ -6364,16 +6364,20 @@
     "564855:pre:opp": 1796199553056,
     "cover:marca:2026-12-02": 1796199555931,
     "cover:as:2026-12-02": 1796199557604,
-    "564855:absences": 1796199557969
+    "564855:absences": 1796199557969,
+    "cover:marca:2026-12-03": 1796293465772,
+    "cover:as:2026-12-03": 1796293466545,
+    "564855:standings": 1796293466778,
+    "onthisday:2026-12-03": 1796293482028
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1796199552628,
+    "fetchedAt": 1796293462956,
     "list": [
       {
         "id": "564855",
         "kickoff": 1796234400000,
-        "status": "TIMED",
+        "status": "FINISHED",
         "competition": "Primera Division",
         "isHome": false,
         "opponent": {
@@ -6384,8 +6388,8 @@
         "rmCrest": "https://crests.football-data.org/86.png",
         "venue": null,
         "score": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "matchday": 23,
         "stage": "REGULAR_SEASON"
@@ -6452,7 +6456,7 @@
       }
     ]
   },
-  "lastNewsRun": 1796199553144,
+  "lastNewsRun": 1796293463404,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6940,7 +6944,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1796199555876,
+  "officialXRun": 1796293465725,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
