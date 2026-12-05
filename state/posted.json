@@ -6372,12 +6372,16 @@
     "cover:marca:2026-12-04": 1796400282054,
     "cover:as:2026-12-04": 1796400282871,
     "onthisday:2026-12-04": 1796400283129,
-    "cover:marca:2026-12-05": 1796444962744,
-    "cover:as:2026-12-05": 1796444963381
+    "cover:marca:2026-12-05": 1796478045546,
+    "cover:as:2026-12-05": 1796478046462,
+    "564775:pre:rm": 1796478042600,
+    "564775:pre:opp": 1796478042771,
+    "564775:absences": 1796478046635,
+    "onthisday:2026-12-05": 1796478046704
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1796425901447,
+    "fetchedAt": 1796478042573,
     "list": [
       {
         "id": "564855",
@@ -6461,7 +6465,7 @@
       }
     ]
   },
-  "lastNewsRun": 1796444959438,
+  "lastNewsRun": 1796478042856,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6949,7 +6953,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1796444962693,
+  "officialXRun": 1796478045493,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7019,6 +7023,9 @@
     "564855:matchinfo": 1,
     "564855:pre:rm": 1,
     "564855:pre:opp": 1,
-    "564855:absences": 1
+    "564855:absences": 1,
+    "564775:pre:rm": 1,
+    "564775:pre:opp": 1,
+    "564775:absences": 1
   }
 }
