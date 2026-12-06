@@ -6379,19 +6379,24 @@
     "564775:absences": 1796554678545,
     "onthisday:2026-12-05": 1796478046704,
     "564775:matchinfo": 1796554674691,
-    "cover:marca:2026-12-06": 1796554677119,
-    "cover:as:2026-12-06": 1796554678253,
+    "cover:marca:2026-12-06": 1796584211270,
+    "cover:as:2026-12-06": 1796584212368,
     "564775:milestones:pre": 1796554678606,
-    "onthisday:2026-12-06": 1796554678667
+    "onthisday:2026-12-06": 1796584224316,
+    "564775:post:rm": 1796584210024,
+    "564775:post:opp": 1796584210163,
+    "564775:motm": 1796584212683,
+    "564775:milestones:post": 1796584212754,
+    "564775:standings": 1796584212826
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1796554674669,
+    "fetchedAt": 1796584209996,
     "list": [
       {
         "id": "564775",
         "kickoff": 1796570100000,
-        "status": "TIMED",
+        "status": "FINISHED",
         "competition": "Primera Division",
         "isHome": false,
         "opponent": {
@@ -6402,8 +6407,8 @@
         "rmCrest": "https://crests.football-data.org/86.png",
         "venue": null,
         "score": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "matchday": 15,
         "stage": "REGULAR_SEASON"
@@ -6470,7 +6475,7 @@
       }
     ]
   },
-  "lastNewsRun": 1796554674848,
+  "lastNewsRun": 1796584210260,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6958,7 +6963,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1796554677059,
+  "officialXRun": 1796584211204,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7033,6 +7038,10 @@
     "564775:pre:opp": 3,
     "564775:absences": 4,
     "564775:matchinfo": 1,
-    "564775:milestones:pre": 1
+    "564775:milestones:pre": 1,
+    "564775:post:rm": 1,
+    "564775:post:opp": 1,
+    "564775:motm": 1,
+    "564775:milestones:post": 1
   }
 }
