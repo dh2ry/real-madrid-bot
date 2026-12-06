@@ -6374,35 +6374,20 @@
     "onthisday:2026-12-04": 1796400283129,
     "cover:marca:2026-12-05": 1796478045546,
     "cover:as:2026-12-05": 1796478046462,
-    "564775:pre:rm": 1796525037450,
+    "564775:pre:rm": 1796554674773,
     "564775:pre:opp": 1796525037582,
-    "564775:absences": 1796525041092,
-    "onthisday:2026-12-05": 1796478046704
+    "564775:absences": 1796554678545,
+    "onthisday:2026-12-05": 1796478046704,
+    "564775:matchinfo": 1796554674691,
+    "cover:marca:2026-12-06": 1796554677119,
+    "cover:as:2026-12-06": 1796554678253,
+    "564775:milestones:pre": 1796554678606,
+    "onthisday:2026-12-06": 1796554678667
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1796506491395,
+    "fetchedAt": 1796554674669,
     "list": [
-      {
-        "id": "564855",
-        "kickoff": 1796234400000,
-        "status": "FINISHED",
-        "competition": "Primera Division",
-        "isHome": false,
-        "opponent": {
-          "name": "Real Sociedad",
-          "fullName": "Real Sociedad de Fútbol",
-          "crest": "https://crests.football-data.org/92.png"
-        },
-        "rmCrest": "https://crests.football-data.org/86.png",
-        "venue": null,
-        "score": {
-          "home": 0,
-          "away": 4
-        },
-        "matchday": 23,
-        "stage": "REGULAR_SEASON"
-      },
       {
         "id": "564775",
         "kickoff": 1796570100000,
@@ -6462,10 +6447,30 @@
         },
         "matchday": 16,
         "stage": "REGULAR_SEASON"
+      },
+      {
+        "id": "564796",
+        "kickoff": 1797796800000,
+        "status": "TIMED",
+        "competition": "Primera Division",
+        "isHome": false,
+        "opponent": {
+          "name": "Deportivo",
+          "fullName": "RC Deportivo La Coruña",
+          "crest": "https://crests.football-data.org/560.png"
+        },
+        "rmCrest": "https://crests.football-data.org/86.png",
+        "venue": null,
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "matchday": 17,
+        "stage": "REGULAR_SEASON"
       }
     ]
   },
-  "lastNewsRun": 1796525037680,
+  "lastNewsRun": 1796554674848,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -6953,7 +6958,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1796525041043,
+  "officialXRun": 1796554677059,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7024,8 +7029,10 @@
     "564855:pre:rm": 1,
     "564855:pre:opp": 1,
     "564855:absences": 1,
-    "564775:pre:rm": 3,
+    "564775:pre:rm": 4,
     "564775:pre:opp": 3,
-    "564775:absences": 3
+    "564775:absences": 4,
+    "564775:matchinfo": 1,
+    "564775:milestones:pre": 1
   }
 }
