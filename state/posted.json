@@ -6401,36 +6401,19 @@
     "cover:as:2026-12-09": 1796843846192,
     "575280:matchinfo": 1796843843197,
     "575280:lineup": 1796846249450,
-    "onthisday:2026-12-09": 1796843846434
+    "onthisday:2026-12-09": 1796843846434,
+    "cover:marca:2026-12-10": 1796891002046,
+    "cover:as:2026-12-10": 1796891003470,
+    "575280:milestones:post": 1796891003838
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1796843843039,
+    "fetchedAt": 1796891000017,
     "list": [
-      {
-        "id": "564775",
-        "kickoff": 1796570100000,
-        "status": "FINISHED",
-        "competition": "Primera Division",
-        "isHome": false,
-        "opponent": {
-          "name": "Athletic",
-          "fullName": "Athletic Club",
-          "crest": "https://crests.football-data.org/77.png"
-        },
-        "rmCrest": "https://crests.football-data.org/86.png",
-        "venue": null,
-        "score": {
-          "home": 1,
-          "away": 1
-        },
-        "matchday": 15,
-        "stage": "REGULAR_SEASON"
-      },
       {
         "id": "575280",
         "kickoff": 1796846400000,
-        "status": "TIMED",
+        "status": "FINISHED",
         "competition": "UEFA Champions League",
         "isHome": false,
         "opponent": {
@@ -6441,8 +6424,8 @@
         "rmCrest": "https://crests.football-data.org/86.png",
         "venue": null,
         "score": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 4
         },
         "matchday": 6,
         "stage": "LEAGUE_STAGE"
@@ -6489,7 +6472,7 @@
       }
     ]
   },
-  "lastNewsRun": 1796852610022,
+  "lastNewsRun": 1796891000046,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7057,7 +7040,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1796853091598,
+  "officialXRun": 1796891002008,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7140,6 +7123,7 @@
     "575280:pre:rm": 2,
     "575280:pre:opp": 2,
     "575280:absences": 2,
-    "575280:matchinfo": 1
+    "575280:matchinfo": 1,
+    "575280:milestones:post": 1
   }
 }
