@@ -6409,32 +6409,15 @@
     "cover:as:2026-12-11": 1797011197927,
     "onthisday:2026-12-11": 1797011198299,
     "cover:marca:2026-12-12": 1797065895369,
-    "cover:as:2026-12-12": 1797065896251
+    "cover:as:2026-12-12": 1797065896251,
+    "564780:pre:rm": 1797123892089,
+    "564780:pre:opp": 1797123892169,
+    "564780:absences": 1797123893421
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1797065894085,
+    "fetchedAt": 1797123891759,
     "list": [
-      {
-        "id": "575280",
-        "kickoff": 1796846400000,
-        "status": "FINISHED",
-        "competition": "UEFA Champions League",
-        "isHome": false,
-        "opponent": {
-          "name": "Arsenal",
-          "fullName": "Arsenal FC",
-          "crest": "https://crests.football-data.org/57.png"
-        },
-        "rmCrest": "https://crests.football-data.org/86.png",
-        "venue": null,
-        "score": {
-          "home": 2,
-          "away": 4
-        },
-        "matchday": 6,
-        "stage": "LEAGUE_STAGE"
-      },
       {
         "id": "564780",
         "kickoff": 1797192000000,
@@ -6477,7 +6460,7 @@
       }
     ]
   },
-  "lastNewsRun": 1797065894117,
+  "lastNewsRun": 1797123892235,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7045,7 +7028,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1797065895311,
+  "officialXRun": 1797123893358,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7129,6 +7112,9 @@
     "575280:pre:opp": 2,
     "575280:absences": 2,
     "575280:matchinfo": 1,
-    "575280:milestones:post": 1
+    "575280:milestones:post": 1,
+    "564780:pre:rm": 1,
+    "564780:pre:opp": 1,
+    "564780:absences": 1
   }
 }
