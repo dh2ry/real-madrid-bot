@@ -6434,28 +6434,8 @@
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1797445567585,
+    "fetchedAt": 1797467468773,
     "list": [
-      {
-        "id": "564780",
-        "kickoff": 1797192000000,
-        "status": "FINISHED",
-        "competition": "Primera Division",
-        "isHome": true,
-        "opponent": {
-          "name": "Osasuna",
-          "fullName": "CA Osasuna",
-          "crest": "https://crests.football-data.org/79.png"
-        },
-        "rmCrest": "https://crests.football-data.org/86.png",
-        "venue": null,
-        "score": {
-          "home": 5,
-          "away": 0
-        },
-        "matchday": 16,
-        "stage": "REGULAR_SEASON"
-      },
       {
         "id": "564796",
         "kickoff": 1797796800000,
@@ -6478,7 +6458,7 @@
       }
     ]
   },
-  "lastNewsRun": 1797445567800,
+  "lastNewsRun": 1797467468979,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7046,7 +7026,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1797445570044,
+  "officialXRun": 1797467469935,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
