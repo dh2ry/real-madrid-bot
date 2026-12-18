@@ -6434,12 +6434,13 @@
     "cover:marca:2026-12-17": 1797532892615,
     "cover:as:2026-12-17": 1797532894005,
     "onthisday:2026-12-17": 1797532894371,
-    "cover:marca:2026-12-18": 1797578449049,
-    "cover:as:2026-12-18": 1797578449944
+    "cover:marca:2026-12-18": 1797603296125,
+    "cover:as:2026-12-18": 1797603297111,
+    "onthisday:2026-12-18": 1797603297365
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1797578446216,
+    "fetchedAt": 1797603292980,
     "list": [
       {
         "id": "564796",
@@ -6463,7 +6464,7 @@
       }
     ]
   },
-  "lastNewsRun": 1797578446248,
+  "lastNewsRun": 1797603293002,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7031,7 +7032,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1797578448995,
+  "officialXRun": 1797603296076,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
