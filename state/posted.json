@@ -6448,16 +6448,19 @@
     "cover:as:2026-12-20": 1797792895702,
     "564796:milestones:pre": 1797777922754,
     "onthisday:2026-12-20": 1797792895941,
-    "564796:lineup": 1797796743845
+    "564796:lineup": 1797796743845,
+    "564796:post:rm": 1797804631573,
+    "564796:post:opp": 1797804631674,
+    "564796:milestones:post": 1797804631907
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1797777918277,
+    "fetchedAt": 1797804631525,
     "list": [
       {
         "id": "564796",
         "kickoff": 1797796800000,
-        "status": "TIMED",
+        "status": "FINISHED",
         "competition": "Primera Division",
         "isHome": false,
         "opponent": {
@@ -6468,8 +6471,8 @@
         "rmCrest": "https://crests.football-data.org/86.png",
         "venue": null,
         "score": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "matchday": 17,
         "stage": "REGULAR_SEASON"
@@ -7142,7 +7145,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1797803230835,
+  "officialXRun": 1797804631769,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
@@ -7240,6 +7243,9 @@
     "564796:pre:opp": 3,
     "564796:absences": 4,
     "564796:matchinfo": 3,
-    "564796:milestones:pre": 1
+    "564796:milestones:pre": 1,
+    "564796:post:rm": 1,
+    "564796:post:opp": 1,
+    "564796:milestones:post": 1
   }
 }
