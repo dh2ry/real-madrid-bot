@@ -6467,28 +6467,8 @@
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1798047959212,
+    "fetchedAt": 1798080430290,
     "list": [
-      {
-        "id": "564796",
-        "kickoff": 1797796800000,
-        "status": "FINISHED",
-        "competition": "Primera Division",
-        "isHome": false,
-        "opponent": {
-          "name": "Deportivo",
-          "fullName": "RC Deportivo La Coruña",
-          "crest": "https://crests.football-data.org/560.png"
-        },
-        "rmCrest": "https://crests.football-data.org/86.png",
-        "venue": null,
-        "score": {
-          "home": 0,
-          "away": 3
-        },
-        "matchday": 17,
-        "stage": "REGULAR_SEASON"
-      },
       {
         "id": "564798",
         "kickoff": 1798989300000,
@@ -6511,7 +6491,7 @@
       }
     ]
   },
-  "lastNewsRun": 1798064246404,
+  "lastNewsRun": 1798080430321,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7157,7 +7137,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1798064246989,
+  "officialXRun": 1798080431581,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
