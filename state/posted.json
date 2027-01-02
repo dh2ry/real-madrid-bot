@@ -6495,7 +6495,7 @@
   },
   "afIds": {},
   "fixtures": {
-    "fetchedAt": 1798821395479,
+    "fetchedAt": 1798858336241,
     "list": [
       {
         "id": "564798",
@@ -6536,10 +6536,30 @@
         },
         "matchday": 19,
         "stage": "REGULAR_SEASON"
+      },
+      {
+        "id": "564818",
+        "kickoff": 1800129600000,
+        "status": "TIMED",
+        "competition": "Primera Division",
+        "isHome": false,
+        "opponent": {
+          "name": "Málaga",
+          "fullName": "Málaga CF",
+          "crest": "https://crests.football-data.org/84.png"
+        },
+        "rmCrest": "https://crests.football-data.org/86.png",
+        "venue": null,
+        "score": {
+          "home": null,
+          "away": null
+        },
+        "matchday": 20,
+        "stage": "REGULAR_SEASON"
       }
     ]
   },
-  "lastNewsRun": 1798842416261,
+  "lastNewsRun": 1798858336747,
   "xSince": {
     "(from:realmadrid OR from:MarioCortegana) -is:retweet -is:reply": "2115024303343501400",
     "(from:FabrizioRomano OR from:MatteMoretto OR from:relevo OR from:diarioas OR from:marca) (\"Real Madrid\" OR \"ريال مدريد\" OR RealMadrid OR #HalaMadrid) -is:retweet -is:reply": "2121622684920590407",
@@ -7185,7 +7205,7 @@
     "Deportivo": "ديبورتيفو",
     "Santander": "سانتاندير"
   },
-  "officialXRun": 1798842417453,
+  "officialXRun": 1798858338377,
   "otdUsed": [
     "2009: الكورنثو: ريال مدريد يسقط 4-0 أمام ألكوركون",
     "2023: بيلينغهام يحسم كلاسيكو مونتجويك بهدف قاتل",
